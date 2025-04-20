@@ -40,13 +40,13 @@ function Contact(){
           
           <div>
           
-          <span className="flex gap-5 " ><img className=" h-14 w-10 "  src="https://media.istockphoto.com/id/1242062342/vector/idea-symbol-light-bulb-pictogram.jpg?s=612x612&w=0&k=20&c=urSjU--Jtlgx4bOUAIkPMXgDTWACEwGxKwoQwGyTi6Q=" alt="noimage" />  <p className="text-blue-600 mt-3 text-2xl">Tips and Tricks</p>              </span>  
+          <span className="flex gap-5 " ><img className=" h-14 w-10 "  src="https://media.istockphoto.com/id/1242062342/vector/idea-symbol-light-bulb-pictogram.jpg?s=612x612&w=0&k=20&c=urSjU--Jtlgx4bOUAIkPMXgDTWACEwGxKwoQwGyTi6Q=" alt="noimage" />  <p className="text-blue-600 mt-3 text-2xl">Tips and Tricks</p>  </span>  
 
           </div>
-          <p className="text-blue-50">
+          <p className="text-blue-600">
           The more detailed your instructions are, the more accurate the final paper will be.
-If needed, include relevant resources, links and academic level of English (ESL/ENL) in the Paper Instructions field.
-A further deadline may result in a lower price.
+          If needed, include relevant resources, links and academic level of English (ESL/ENL) in the Paper Instructions field.
+          A further deadline may result in a lower price.
 
           </p>
          

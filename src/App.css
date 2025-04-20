@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 *{
-    font-family: urbanist;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
 
@@ -24,6 +24,13 @@
     background-color: blue;
     color: crimson;
     transform: rotateY(180deg);
+  }
+
+  button:hover{
+    color:white;
+    font-weight: 300;
+    background-color: blue;
+    
   }
   
   .card:hover{
@@ -99,9 +106,16 @@
     align-items: center;
 
    }
+
+   #writ{
+    display: none;
+
+   }
   
     
 }
+
+
 
 
 

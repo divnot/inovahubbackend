@@ -282,9 +282,9 @@ function Home(){
           <img src="https://asset.edubirdie.com/bundles/asterfreelance/_layout/images/EdubirdieCom/mars/bird-with-stick.avif?1744120257" alt="noimage" />
         </div>
         <div>
-          <p className="text-3xl font-bold">Join our 150+ of happy users</p>
-          <p>Get original papers written according to your instructions</p>
-          <p> 
+          <p className="text-3xl font-bold m-3">Join our 150+ of happy users</p>
+          <p className="m-3">Get original papers written according to your instructions</p>
+          <p className="m-3"> 
           Save time for what matters most
           </p>
           <div className="flex md:justify-start justify-center">
