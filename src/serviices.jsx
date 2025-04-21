@@ -37,7 +37,7 @@ function Home(){
     </div>
 
 
-    <section className="grid grid-cols-3 md:m-14  m-4 justify-items-center items-center">
+    <section className="grid grid-cols-3 md:m-14  m-3 justify-items-center items-center">
         <div>
             <span className="flex md:gap-5 gap-3"><img  className=" md:h-20 h-10 md:w-20 w-8 " src="https://cdn-icons-png.flaticon.com/128/7922/7922188.png" alt="Noimage" /> <p className="font-bold  ">Mars Fitness </p> </span>
         </div>
