@@ -1,14 +1,20 @@
 import React from "react"
 import All from "./allone.jsx";
-import About from "./pakges.jsx"
+import InovaHubPremiumPage from "./pakges.jsx"
 import Home from "./serviices.jsx"
-import Contact from "./wroking.jsx";
+import { Contact} from "./wroking.jsx";
 import Project from "./about1.jsx";
+import InovaHubPrivacyPolicy from "./orderpage.jsx";
+import InovaHubTerms from "./terms.jsx";
+import InovaHubSupport from "./support.jsx";
+import  InovaHubAppShowcase from "./screenpage.jsx"
 import { createBrowserRouter } from "react-router-dom";
 import { RouterProvider } from "react-router-dom";
+import CreatorCompetition from "./Creator.jsx";
+import BlueTickPage from "./bluetick.jsx";
 import './App.css';
 import Gallary from "./websit.jsx";
-import Order from "./orderpage.jsx";
+
 const router = createBrowserRouter(
   [
     {
@@ -32,7 +38,7 @@ const router = createBrowserRouter(
       
         },
         {
-          path:'/Contact',
+          path:'/working',
           element:<Contact/>,
       
         },
@@ -42,12 +48,45 @@ const router = createBrowserRouter(
       
         },
         {
-          path:'/order',
-          element:<Order/>,
+          path:'/orderpage',
+          element:<InovaHubPrivacyPolicy/>,
       
         },
+         {
+          path:'/terms',
+          element:<InovaHubTerms/>,
+      
+        },
+        {
+          path:'/support',
+          element:<InovaHubSupport/>,
+      
+        },
+         {
+          path:'/screenpage',
+          element:< InovaHubAppShowcase/>,
+      
+        }
+        ,
+         {
+          path:'/bluetick',
+          element:< BlueTickPage/>,
+      
+        }
+        ,
+         {
+          path:'/Creator',
+          element:< CreatorCompetition/>,
+      
+        }
+        ,
+         {
+          path:'/pakges',
+          element:<InovaHubPremiumPage/>,
+      
+        }
         
-       
+      
       ],
     }
   ]

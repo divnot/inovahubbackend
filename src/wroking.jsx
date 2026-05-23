@@ -1,6 +1,6 @@
 import React from "react";
 
-function Contact(){
+export function Contact(){
     return(
       <>
 
@@ -296,4 +296,3 @@ A further deadline may result in a lower price.
     )
 }
 
-export default Contact;
