@@ -7,6 +7,7 @@ import Project from "./about1.jsx";
 import InovaHubPrivacyPolicy from "./orderpage.jsx";
 import InovaHubTerms from "./terms.jsx";
 import InovaHubSupport from "./support.jsx";
+import PremiumInternshipPage from "./about1"
 import  InovaHubAppShowcase from "./screenpage.jsx"
 import { createBrowserRouter } from "react-router-dom";
 import { RouterProvider } from "react-router-dom";
@@ -27,11 +28,7 @@ const router = createBrowserRouter(
           element:<Home/>,
       
         },
-        {
-          path:'/about',
-          element:<About/>,
-      
-        },
+        
         {
           path:'/project',
           element:<Project/>,
@@ -83,6 +80,13 @@ const router = createBrowserRouter(
          {
           path:'/pakges',
           element:<InovaHubPremiumPage/>,
+      
+        }
+        ,
+        ,
+         {
+          path:'/about1',
+          element:<PremiumInternshipPage/>,
       
         }
         

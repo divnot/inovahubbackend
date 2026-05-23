@@ -74,7 +74,7 @@ function Footer(){
 
           <li>
             <NavLink
-              to="#"
+              to="/about1"
               className="hover:text-blue-500 transition"
             >
               Internship Portal
@@ -127,7 +127,7 @@ function Footer(){
           </li>
 
           <li className="hover:text-blue-500 transition cursor-pointer">
-            <NavLink to="/about">
+            <NavLink to="/about1">
               Booking Services
             </NavLink>
           
@@ -196,7 +196,7 @@ function Footer(){
       <div className="flex items-center gap-8 text-gray-600 font-medium">
 
         <NavLink
-          to="\orderpage"
+          to="/orderpage"
           className="hover:text-blue-500 transition"
         >
           Privacy Policy

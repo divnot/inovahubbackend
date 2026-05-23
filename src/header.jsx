@@ -65,7 +65,7 @@ function handlemal(){
           </li>
         </NavLink>
 
-        <NavLink to="/about">
+        <NavLink to="/pakges">
           <li className="text-gray-700 hover:text-blue-500 font-semibold transition duration-300 cursor-pointer">
             Services
           </li>
