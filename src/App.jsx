@@ -13,6 +13,9 @@ import { createBrowserRouter } from "react-router-dom";
 import { RouterProvider } from "react-router-dom";
 import CreatorCompetition from "./Creator.jsx";
 import BlueTickPage from "./bluetick.jsx";
+import ContactForm from "./contact.jsx";
+import AdminDashboard from "./admindashboard.jsx";
+import ChatApp from "./community.jsx";
 import './App.css';
 import Gallary from "./websit.jsx";
 
@@ -87,6 +90,24 @@ const router = createBrowserRouter(
          {
           path:'/about1',
           element:<PremiumInternshipPage/>,
+      
+        }
+         ,
+         {
+          path:'/contact',
+          element:<ContactForm/>,
+      
+        }
+         ,
+         {
+          path:'/admindahsbaord',
+          element:<AdminDashboard/>,
+      
+        }
+         ,
+         {
+          path:'/appchat',
+          element:<ChatApp/>,
       
         }
         

@@ -88,6 +88,17 @@ function handlemal(){
             About
           </li>
         </NavLink>
+        <NavLink to="/contact">
+          <li className="text-gray-700 hover:text-blue-500 font-semibold transition duration-300 cursor-pointer">
+            Contact
+          </li>
+        </NavLink>
+        {/* <NavLink to="/admindahsbaord">
+          <li className="text-gray-700 hover:text-blue-500 font-semibold transition duration-300 cursor-pointer">
+            AdminDashboard
+          </li>
+        </NavLink> */}
+
 
       </ul>
     </div>
@@ -97,7 +108,7 @@ function handlemal(){
 
       {/* Join Button */}
       <button className="hidden md:block bg-gradient-to-r from-blue-500 to-cyan-400 hover:opacity-90 text-white px-6 py-3 rounded-2xl font-bold shadow-lg transition duration-300">
-        < a href=" https://whatsapp.com/channel/0029VbBn9EXDzgT7sB9f0A47">Join Community
+        < a href="/appchat">Join Community
         </a>
         
       </button>
