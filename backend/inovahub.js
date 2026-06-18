@@ -33,6 +33,7 @@
 // });
 
 import 'dotenv/config';
+// import { GoogleGenAI } from "@google/genai";
 import express from 'express';
 import route from './route.js';
 import cors from 'cors';
@@ -43,7 +44,7 @@ const app = express();
 
 // 1. Cleaned up Express Middleware (Removed the duplicate)
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: "https://my-frontend-site.vercel.app",
   credentials: true
 }));
 app.use(express.json());
@@ -53,7 +54,7 @@ const server = createServer(app);
 // 2. FIXED: Passed the CORS options directly into the Socket.io Server constructor
 const io = new Server(server, {
   cors: {
-    origin: "http://localhost:5173",
+    origin: "https://my-frontend-site.vercel.app",
     methods: ["GET", "POST"],
     credentials: true
   }
@@ -82,8 +83,29 @@ const room = "group";
 
 app.use(route);
 
-const PORT = 5000;
 
-server.listen(PORT, () => {
-  console.log(`Server is live on http://localhost:${PORT}`);
-});
+
+
+// Automatically reads process.env.GEMINI_API_KEY
+// const ai = new GoogleGenAI({});
+
+// async function generateText() {
+//   try {
+//     const response = await ai.models.generateContent({
+//       // Use the stable version matching the new SDK framework
+//       model: "gemini-2.5-flash", 
+//       contents: "hi i m anant sir",
+//     });
+
+//     console.log("Gemini Output:", response.text);
+//   } catch (error) {
+//     console.error("API Error:", error.message);
+//   }
+// }
+
+// generateText();
+// const PORT = 5000;
+
+// server.listen(PORT, () => {
+//   console.log(`Server is live on http://localhost:${PORT}`);
+// });

@@ -21,7 +21,7 @@ export default function ContactForm() {
     console.log(formData);
     try {
       // 1. Send the data to your Node.js server via a POST request
-      const response = await fetch('http://localhost:5000/contact', {
+      const response = await fetch('https://inovahubbackend.vercel.app/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json', // Tells the backend we are sending JSON data
